@@ -1,13 +1,13 @@
 {
-  "DocID": "1307256918",
-  "ConstructedName": "rpt.00013061.0000000000000000.20261206.082356735.RTMLZHBSPP_2026.zip",
+  "DocID": "1309975345",
+  "ConstructedName": "rpt.00013061.0000000000000000.20261213.081539758.RTMLZHBSPP_2026.zip",
   "FriendlyName": "RTMLZHBSPP_2026",
-  "PublishDate": "2026-12-06T08:23:54-06:00",
-  "ContentSize": 12723738,
+  "PublishDate": "2026-12-13T08:15:37-06:00",
+  "ContentSize": 12986736,
   "SourceYear": 2026,
-  "Sha256": "6f16e3df71462b1cab021c16bdb114a0cdfd93cc4fa9d2ad70035bd2a4e7d084",
+  "Sha256": "50310e351967c811989ad4a17e372ea7053a2ab88c6271541655652ef08cac86",
   "AssetName": "ercot-latest.zip",
-  "MirroredAt": "2026-12-06T21:23:47.399320+00:00",
+  "MirroredAt": "2026-12-14T04:28:40.581595+00:00",
   "SourceReportTypeId": 13061,
   "SourceUrl": "https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13061"
 }
